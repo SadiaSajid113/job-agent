@@ -2,11 +2,11 @@
 
 # 
 
-# Name: AI Student
+# Name: Sadia Sajid
 
 # 
 
-# City: Pakistan (Looking for remote work)
+# City:Hassan Abdal Pakistan (Looking for remote work)
 
 # 
 
